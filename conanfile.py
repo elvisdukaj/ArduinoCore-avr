@@ -14,7 +14,6 @@ def _get_board(board: str):
 
 class arduinoRecipe(ConanFile):
     name = "arduino"
-    version = "1.0.0"
     package_type = "library"
 
     # Optional metadata
